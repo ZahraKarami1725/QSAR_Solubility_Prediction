@@ -1,0 +1,8 @@
+rdkit-pypi
+pandas
+scikit-learn
+xgboost
+numpy
+matplotlib
+streamlit
+seaborn
